@@ -1,0 +1,20 @@
+# Entanglement survival under local noise
+
+Every physical site is independently depolarized. No system carrying quantum information bypasses the channel. The partition is between laboratories. The first surviving entanglement and the probability of a useful pair are different questions.
+
+## Research routes
+
+- [Overview](README.md) — the split changes the size law.
+- [Finite theorem and limits](science/README.md) — the noise convention, sufficient regions and the case of a small first block.
+- [No surviving input](science/separability.md) — positive subset expansion and separability on the remaining systems.
+- [Existence of a pair](science/encoding.md) — independent Clifford encoding, projection and weighting by success.
+- [Probability](science/recovery.md) — a comparison on either arm bounds all local recovery protocols.
+- [Ten-qubit experiment](science/example.md) — exact code and GHZ comparison.
+
+## Study and verification
+
+- [Study questions](learning/milestones.md) and [textbook bridge](learning/bridge.md) — background before proofs.
+- [Attribution](references/README.md) — what the whole-block criterion and prior coding methods give.
+- [Reproduction](verification/README.md) — run python3 -I verification/check.py.
+
+The finite bounds leave a gap. The one-block success cost does not settle asymptotic distillation rates.

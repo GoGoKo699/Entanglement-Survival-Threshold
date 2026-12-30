@@ -72,3 +72,7 @@ Each entry counts qubits on Bob's side. The first numerical column is the last s
 The [integer checks](../verification/README.md) avoid rounding at the strict boundary. A [fixed ten-qubit example](example.md) can succeed before the averaged test. A separate [recovery bound](recovery.md) explains how much the probability of a useful outcome can cost.
 
 [Repository](../README.md) · [Learning route](../learning/README.md) · [Prior work](../references/README.md)
+
+## [Which approaches to the Pauli boundary are hard?](extension.md)
+
+Balanced Pauli memories need Θ(1/δ) qubits per arm near the interior of an entanglement-breaking face, while a single pair suffices along the dephasing edge.

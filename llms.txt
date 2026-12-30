@@ -18,3 +18,8 @@ Every physical site is independently depolarized. No system carrying quantum inf
 - [Reproduction](verification/README.md) — run python3 -I verification/check.py.
 
 The finite bounds leave a gap. The one-block success cost does not settle asymptotic distillation rates.
+
+## Which approaches to the Pauli boundary are hard?
+
+- [Model and proof](science/extension.md) — Balanced Pauli memories need Θ(1/δ) qubits per arm near the interior of an entanglement-breaking face, while a single pair suffices along the dephasing edge.
+- [Finite check](verification/check_extension.py)

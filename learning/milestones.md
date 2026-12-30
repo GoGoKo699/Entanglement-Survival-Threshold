@@ -95,3 +95,9 @@ The reference witness has nonpositive mean. Comparing accepted weights shows tha
 
 **M30 · How often can equal memories yield a useful pair?** (M17, M21, M25, M26, M29, §6.1.2)
 At ⌈C/δ⌉ qubits per arm, sufficiently large fixed C allows the target margin. Error-free runs pass, matching the [exponential cost](../science/recovery.md) for one batch. Many-batch rates remain outside the result.
+
+## Apply the final milestone
+
+Compare two independent dephasing channels on Bell coherence with the isotropic channel of the same identity probability. Locate the failed step in the interior-mixture argument.
+
+[Compare with the derivation](../science/extension.md) · [Reproduce a finite case](../verification/check_extension.py)

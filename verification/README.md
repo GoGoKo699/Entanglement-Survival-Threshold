@@ -35,3 +35,7 @@ Compressed visibilities passed for k = 1,...,8 at all three offsets.
 A finite grid cannot prove a universal statement over inputs. The [separability proof](../science/separability.md) covers arbitrary dimensions of the two active subsystems, and the [probability proof](../science/recovery.md) covers all allowed recovery operations. Neither relies on numerical extrapolation.
 
 [Repository](../README.md)
+
+## [Which approaches to the Pauli boundary are hard?](../science/extension.md)
+
+Run `python3 verification/check_extension.py` from the repository root with Python 3.11 and the standard library. Successful execution ends without an assertion failure. The finite examples exercise the calculation under the assumptions on the linked page. The general conclusion uses the proof there.

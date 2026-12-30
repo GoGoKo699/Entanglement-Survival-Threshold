@@ -11,6 +11,10 @@ At visibility $`1/3`$, independent depolarization breaks entanglement with any r
 
 These orders locate the **first possible survival** across the two laboratories. Below the proved lower bounds, every input gives a separable output. The matching upper bounds come from encoding a Bell pair and locally testing for errors. [Finite bounds and proofs](science/README.md)
 
+## Which approaches to the Pauli boundary are hard?
+
+In the interior of a Pauli face the balanced survival cost stays of order 1/δ, where δ now denotes the largest error probability minus one half. On a dephasing edge one pair can survive at every positive offset. [Derivation and limits](science/extension.md) · [Finite check](verification/check_extension.py)
+
 ## What does survival buy?
 
 At visibility $`4/9`$, a bare Bell pair and a ten-qubit GHZ state shared equally both become separable. Encode each half of the Bell pair in the five-qubit perfect code instead. [The two syndrome tests](science/example.md) pass together in **0.982%** of attempts. Their accepted pair has **53.777% Bell fidelity**, above the separable limit of 50%.

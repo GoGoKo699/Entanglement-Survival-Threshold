@@ -39,3 +39,9 @@ A finite grid cannot prove a universal statement over inputs. The [separability 
 ## [Which approaches to the Pauli boundary are hard?](../science/extension.md)
 
 Run `python3 verification/check_extension.py` from the repository root with Python 3.11 and the standard library. Successful execution ends without an assertion failure. The finite examples exercise the calculation under the assumptions on the linked page. The general conclusion uses the proof there.
+
+## How many transverse errors can a repetition filter tolerate?
+
+[Proof](../science/near-dephasing.md)
+
+Run `python3 verification/check_near_dephasing.py` from the repository root using Python 3.10 or later. The test enumerates accepted physical Pauli strings, compares the resulting Bell probability with the exact filter test and checks the one-to-two qubit transition. The final line is `OK`. The finite test illustrates the argument. The general guarantee follows from the proof.

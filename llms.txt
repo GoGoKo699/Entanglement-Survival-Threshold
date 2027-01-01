@@ -23,3 +23,7 @@ The finite bounds leave a gap. The one-block success cost does not settle asympt
 
 - [Model and proof](science/extension.md) — Balanced Pauli memories need Θ(1/δ) qubits per arm near the interior of an entanglement-breaking face, while a single pair suffices along the dephasing edge.
 - [Finite check](verification/check_extension.py)
+
+How many transverse errors can a repetition filter tolerate?
+Near a dephasing edge a repetition filter preserves entanglement in blocks of order the transverse error divided by the squared boundary excess, even when a single pair fails.
+Read science/near-dephasing.md for the proof, learning/README.md for the exercise and verification/README.md for the check.

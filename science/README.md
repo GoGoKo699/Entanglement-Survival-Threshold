@@ -76,3 +76,7 @@ The [integer checks](../verification/README.md) avoid rounding at the strict bou
 ## [Which approaches to the Pauli boundary are hard?](extension.md)
 
 Balanced Pauli memories need Θ(1/δ) qubits per arm near the interior of an entanglement-breaking face, while a single pair suffices along the dephasing edge.
+
+## [How many transverse errors can a repetition filter tolerate?](near-dephasing.md)
+
+Near a dephasing edge a repetition filter preserves entanglement in blocks of order the transverse error divided by the squared boundary excess, even when a single pair fails.

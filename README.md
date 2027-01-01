@@ -35,6 +35,12 @@ python3 -I verification/check.py
 
 The leading size constants, the optimal success exponent and the size sufficient for a constant chance of recovery remain open here. The results concern one noisy block and one specified partition.
 
+## How many transverse errors can a repetition filter tolerate?
+
+Near a dephasing edge a repetition filter preserves entanglement in blocks of order the transverse error divided by the squared boundary excess, even when a single pair fails.
+
+[Derivation and scope](science/near-dephasing.md) · [Worked example](learning/README.md#near-dephasing) · [Finite check](verification/check_near_dephasing.py)
+
 ## Purpose
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
